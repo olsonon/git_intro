@@ -1,1 +1,2 @@
-Your Name
+Onika Olson
+olsonon@oregonstate.edu
